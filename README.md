@@ -1,8 +1,6 @@
 # SAP-1.5 VHDL Processor
 
-A modular VHDL implementation of a small SAP-1-style (Simple-As-Possible) computer. The project brings together a controller, datapath, registers, an ALU, and a 16 × 8-bit memory to demonstrate instruction fetch, decode, and execution in a compact processor design.
-
-> **Project scope:** This repository contains the processor source modules and a sample program initialized in the RAM model. It does not currently include a testbench, waveform captures, or a project-specific build script.
+A modular VHDL implementation of a SAP-1-style (Simple-As-Possible) computer. The design connects a controller, datapath, registers, an ALU, and a 16 × 8-bit memory to demonstrate instruction fetch, decode, and execution.
 
 ## Features
 
@@ -54,14 +52,14 @@ The top-level `SAP1` entity connects the datapath components through an 8-bit sh
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/<your-username>/SAP-1.5-VHDL.git
+   git clone https://github.com/Yomna-Elbaalawy/SAP-1.5-VHDL.git
    cd SAP-1.5-VHDL
    ```
 
 2. Open the VHDL source files in a VHDL simulator or synthesis tool that supports the libraries and constructs used by this project.
 3. Add a testbench for the `SAP1` top-level entity, provide clock and reset stimuli, and inspect `Output_data` to verify the sample program.
 
-No simulator-specific project files or automated test commands are included yet. The source uses `STD_LOGIC_ARITH` and `STD_LOGIC_UNSIGNED` in addition to `IEEE.STD_LOGIC_1164`; support for these packages varies by tool. For portable projects, consider migrating arithmetic to `IEEE.NUMERIC_STD` and adding a self-checking testbench.
+The VHDL files use `STD_LOGIC_ARITH` and `STD_LOGIC_UNSIGNED` alongside `IEEE.STD_LOGIC_1164`. Support for these packages varies across simulators. A self-checking testbench and simulator-specific build command can be added for the target toolchain.
 
 ## Reset and clock notes
 
