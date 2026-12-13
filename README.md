@@ -73,7 +73,3 @@ The top-level entity exposes `Clk` and `Clr` inputs and an 8-bit `Output_data` o
 - Document expected output for the sample RAM program and capture representative waveforms.
 - Standardize arithmetic on `IEEE.NUMERIC_STD` for improved portability.
 - Add simulator-specific compile/run scripts and continuous integration checks.
-
-## License
-
-No license file is currently included. Add a license before redistributing or reusing this project if you own the rights to do so.
